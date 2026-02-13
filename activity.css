@@ -1,0 +1,325 @@
+/* Activity Feed Styles */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    padding: 16px 0;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.topbar-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+
+.page-back-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.page-back-link:hover {
+    color: var(--text-primary);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+}
+.page-heading {
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+.activity-layout {
+    display: flex;
+    gap: 32px;
+}
+
+.feed-column {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sidebar-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+.post-box {
+    background-color: var(--bg-secondary);
+    padding: 16px;
+    border-radius: 4px;
+
+    border: 1px solid var(--border-color);
+}
+
+.post-header {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.post-avatar-small {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+}
+
+.post-input {
+    flex-grow: 1;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    padding: 8px 12px;
+    color: var(--text-primary);
+    border-radius: 2px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.btn-action {
+    padding: 6px 12px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.btn-submit {
+    padding: 6px 20px;
+    background-color: var(--accent-primary);
+    color: white;
+    font-weight: 500;
+    border-radius: 2px;
+}
+
+
+.feed-item {
+    background-color: rgba(0, 0, 0, 0.2);
+
+    border-radius: 4px;
+    padding: 16px;
+    border: 1px solid transparent;
+}
+
+.feed-item:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.feed-header {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.feed-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 4px;
+
+    border: 2px solid var(--border-color);
+}
+
+.feed-meta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.feed-user {
+    font-size: 15px;
+    color: #c1dbf4;
+
+}
+
+.user-name {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.feed-time {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.feed-content {
+    margin-left: 64px;
+
+    margin-bottom: 12px;
+}
+
+.feed-text {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+
+.achievement-unlock {
+    background: linear-gradient(90deg, rgba(82, 196, 26, 0.1), transparent);
+    border-left: 4px solid #52c41a;
+    padding: 12px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.unlock-icon {
+    font-size: 32px;
+}
+
+.unlock-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e6e6e6;
+}
+
+.unlock-info p {
+    font-size: 13px;
+    color: #bfbfbf;
+}
+
+
+.feed-image-container {
+    height: 200px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+}
+
+.web-project {
+    color: var(--accent-primary);
+    font-family: monospace;
+}
+
+.feed-quote {
+    font-style: italic;
+    color: var(--text-secondary);
+    border-left: 3px solid var(--border-color);
+    padding-left: 12px;
+}
+
+.feed-footer {
+    margin-left: 64px;
+    display: flex;
+    gap: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 8px;
+}
+
+.btn-like,
+.btn-comment {
+    font-size: 12px;
+    color: #66c0f4;
+    opacity: 0.8;
+}
+
+.btn-like:hover,
+.btn-comment:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+
+.sidebar-card {
+    background-color: var(--bg-secondary);
+    padding: 16px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.sidebar-card h3 {
+    font-size: 14px;
+    color: #66c0f4;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.event-list li {
+    display: flex;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.event-date {
+    color: var(--accent-primary);
+    font-weight: bold;
+    min-width: 45px;
+}
+
+.friends-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.friend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.friend-status {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.friend-status.online {
+    background-color: #66c0f4;
+    border: 1px solid #000;
+}
+
+.friend-status.ingame {
+    background-color: #82c41a;
+    border: 1px solid #000;
+}
+
+@media (max-width: 900px) {
+    .activity-layout {
+        flex-direction: column;
+    }
+
+    .feed-content,
+    .feed-footer {
+        margin-left: 0;
+    }
+}

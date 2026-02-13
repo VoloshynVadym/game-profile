@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій Профіль</title>
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <main class="main-content">
+        <div class="dashboard-shell">
+
+            <aside class="dashboard-sidebar">
+
+                <section class="sidebar-module user-identity">
+                    <div class="profile-avatar-container">
+                        <img src="/img/profile_photo.jpg" alt="Вадим" class="profile-avatar">
+                        <div class="avatar-frame"></div>
+                        <div class="avatar-badge">
+                            <div class="avatar-badge-icon">🎓</div>
+                        </div>
+                    </div>
+                    <div class="user-names">
+                        <h1 class="profile-name">Вадим </h1>
+                        <div class="user-location">📍 Херсон, Україна <span class="edit-icon"></span></div>
+                        <div class="ksu-dev-badge">🛠️ KSU Team</div>
+                        <div class="profile-meta">
+                            <span class="meta-item">ID: 460</span>
+                            <span class="status-badge">Online</span>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section class="sidebar-module level-card"
+                    data-tooltip="До наступного рівня: 756 XP. Загальний прогрес: 89%">
+                    <div class="level-container">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" stroke-dasharray="89, 100"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <text x="18" y="20.35" class="percentage">7</text>
+                        </svg>
+                        <div class="level-label">Рівень (6244 XP)</div>
+                    </div>
+                </section>
+
+
+                <section class="sidebar-module quick-stats">
+                    <div class="mini-stat">
+                        <span class="stat-label">Серія</span>
+                        <span class="stat-value">3 🔥</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="stat-label">Рейтинг</span>
+                        <span class="stat-value">#1 🏆</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="stat-label">Бал</span>
+                        <span class="stat-value">92.5 📈</span>
+                    </div>
+                </section>
+
+
+
+            </aside>
+
+
+            <div class="dashboard-center">
+
+                <div class="dashboard-main">
+
+
+                    <div class="privacy-notice">
+                        <span class="privacy-notice-icon">ℹ️</span>
+                        <div>
+                            <strong class="privacy-notice-title"> обмежений доступ</strong>
+                            <span class="privacy-notice-text">Ви переглядаєте приватний профіль. Деяка особиста
+                                інформація, та деталі приховані налаштуваннями конфіденційності
+                                користувача.</span>
+                        </div>
+                    </div>
+
+
+                    <section class="dashboard-module faculty-module">
+                        <h2 class="module-heading">Факультет</h2>
+                        <div class="faculty-card-modern">
+                            <div class="guild-emblem">💻</div>
+                            <div class="guild-info">
+                                <div class="guild-name">Комп'ютерних наук, фізики та математики</div>
+                                <div class="guild-stats">
+                                    <span class="guild-stat">📜 Курс: 1 (Магістр)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+
+
+
+                    <section class="dashboard-module heatmap-module">
+                        <h2 class="module-heading">Карта Відвідуваності (2024-2025)</h2>
+                        <div class="heatmap-container">
+                            <div class="heatmap-grid" id="heatmap-grid"></div>
+                        </div>
+                        <div class="heatmap-legend">
+                            <div class="legend-box level-0"></div>
+                            <div class="legend-box level-1"></div>
+                            <div class="legend-box level-2"></div>
+                            <div class="legend-box level-3"></div>
+                            <div class="legend-box level-4"></div>
+                        </div>
+                    </section>
+
+
+
+                    <div class="bottom-modules"></div>
+                </div>
+
+
+                <aside class="dashboard-right">
+                    <section class="dashboard-module contacts-module">
+                        <h2 class="module-heading small">Контакти <span class="contacts-count">24</span></h2>
+                        <div class="contacts-list-mini">
+                            <div class="contact-item-mini">
+                                <div class="contact-avatar-wrapper">
+                                    <img src="/img/profile_photo.jpg" alt="Friend 1" class="contact-avatar-mini">
+                                    <span class="contact-status online"></span>
+                                </div>
+                                <span class="contact-name">Олександр П.</span>
+                            </div>
+                            <div class="contact-item-mini">
+                                <div class="contact-avatar-wrapper">
+                                    <img src="/img/profile_photo.jpg" alt="Friend 2" class="contact-avatar-mini">
+                                    <span class="contact-status busy"></span>
+                                </div>
+                                <span class="contact-name">Марія К.</span>
+                            </div>
+                            <div class="contact-item-mini">
+                                <div class="contact-avatar-wrapper">
+                                    <img src="/img/profile_photo.jpg" alt="Friend 3" class="contact-avatar-mini">
+                                    <span class="contact-status offline"></span>
+                                </div>
+                                <span class="contact-name">Дмитро В.</span>
+                            </div>
+                        </div>
+                        <button class="btn-all-contacts">Всі контакти</button>
+                    </section>
+
+                    <section class="dashboard-module rank-module">
+                        <h2 class="module-heading small">Рейтинг у групі</h2>
+                        <div class="rank-value-wrap">
+                            <span class="rank-value">1</span>
+                            <span class="rank-of">з 24</span>
+                        </div>
+                        <p class="rank-desc">Місце за середнім балом у поточному семестрі.</p>
+                        <a href="#" class="rank-link">Детальний рейтинг</a>
+                    </section>
+
+                    <section class="dashboard-module tip-module">
+                        <h2 class="module-heading small">Порада дня</h2>
+                        <p class="tip-text">Регулярні короткі сесії навантаження краще за одну довгу перед екзаменом —
+                            спробуй техніку Pomodoro.</p>
+                    </section>
+
+                    <section class="dashboard-module stats-week-module">
+                        <h2 class="module-heading small">Активність за тиждень</h2>
+                        <div class="stats-week-bars">
+                            <div class="stats-week-bar" data-label="Пн" style="--h: 70%"></div>
+                            <div class="stats-week-bar" data-label="Вт" style="--h: 90%"></div>
+                            <div class="stats-week-bar" data-label="Ср" style="--h: 45%"></div>
+                            <div class="stats-week-bar" data-label="Чт" style="--h: 100%"></div>
+                            <div class="stats-week-bar" data-label="Пт" style="--h: 60%"></div>
+                            <div class="stats-week-bar" data-label="Сб" style="--h: 20%"></div>
+                            <div class="stats-week-bar" data-label="Нд" style="--h: 10%"></div>
+                        </div>
+                    </section>
+                    <section class="dashboard-module calendar-module">
+                        <h2 class="module-heading small">Календар</h2>
+                        <div class="calendar-mini">
+                            <div class="calendar-header">
+                                <span class="month-name">Лютий 2026</span>
+                            </div>
+                            <div class="calendar-grid">
+                                <div class="day-name">Пн</div>
+                                <div class="day-name">Вт</div>
+                                <div class="day-name">Ср</div>
+                                <div class="day-name">Чт</div>
+                                <div class="day-name">Пт</div>
+                                <div class="day-name">Сб</div>
+                                <div class="day-name">Нд</div>
+
+                                <button class="day prev-month">26</button>
+                                <button class="day prev-month">27</button>
+                                <button class="day prev-month">28</button>
+                                <button class="day prev-month">29</button>
+                                <button class="day prev-month">30</button>
+                                <button class="day prev-month">31</button>
+                                <button class="day">1</button>
+                                <button class="day">2</button>
+                                <button class="day">3</button>
+                                <button class="day">4</button>
+                                <button class="day">5</button>
+                                <button class="day">6</button>
+                                <button class="day">7</button>
+                                <button class="day">8</button>
+                                <button class="day">9</button>
+                                <button class="day">10</button>
+                                <button class="day">11</button>
+                                <button class="day current">12</button>
+                                <button class="day">13</button>
+                                <button class="day">14</button>
+                                <button class="day">15</button>
+                                <button class="day">16</button>
+                                <button class="day">17</button>
+                                <button class="day">18</button>
+                                <button class="day">19</button>
+                                <button class="day">20</button>
+                                <button class="day">21</button>
+                                <button class="day">22</button>
+                                <button class="day">23</button>
+                                <button class="day">24</button>
+                                <button class="day">25</button>
+                                <button class="day">26</button>
+                                <button class="day">27</button>
+                                <button class="day">28</button>
+                            </div>
+                        </div>
+                    </section>
+
+
+            </div>
+            </section>
+
+            <section class="dashboard-module quests-module">
+                <h2 class="module-heading small">
+                    <span>Щоденні Квести</span>
+                    <span class="quest-timer">🔥 4г 12хв</span>
+                </h2>
+                <div class="quests-list">
+                    <div class="quest-item">
+                        <div class="quest-icon">📚</div>
+                        <div class="quest-content">
+                            <div class="quest-header">
+                                <span class="quest-title">Бібліофіл</span>
+                                <span class="quest-reward" title="Нагорода">+50 XP</span>
+                            </div>
+                            <div class="quest-progress-bg">
+                                <div class="quest-progress-fill" style="width: 0%"></div>
+                            </div>
+                            <div class="quest-meta">
+                                <span>Відвідати бібліотеку</span>
+                                <span>0/1</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quest-item completed">
+                        <div class="quest-icon">⚡</div>
+                        <div class="quest-content">
+                            <div class="quest-header">
+                                <span class="quest-title">Активний студент</span>
+                                <span class="quest-reward claimed">Отримано</span>
+                            </div>
+                            <div class="quest-progress-bg">
+                                <div class="quest-progress-fill"
+                                    style="width: 100%; background: var(--accent-primary);"></div>
+                            </div>
+                            <div class="quest-meta">
+                                <span>Відвідати 3 пари</span>
+                                <span>3/3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quest-item">
+                        <div class="quest-icon">💤</div>
+                        <div class="quest-content">
+                            <div class="quest-header">
+                                <span class="quest-title">Сон — для слабких</span>
+                                <span class="quest-reward">+100 XP</span>
+                            </div>
+                            <div class="quest-progress-bg">
+                                <div class="quest-progress-fill" style="width: 60%"></div>
+                            </div>
+                            <div class="quest-meta">
+                                <span>Зробити лабу вночі</span>
+                                <span>В процесі</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </aside>
+        </div>
+        </div>
+
+
+        <div class="modal-backdrop" id="settings-modal">
+            <div class="modal-content settings-advanced-modal">
+                <div class="modal-header">
+                    <h2 class="modal-title">Налаштування</h2>
+                    <span class="modal-close" id="close-settings">&times;</span>
+                </div>
+                <div class="modal-body settings-layout">
+
+                    <aside class="modal-sidebar">
+                        <button class="settings-tab-btn active" data-tab="account">
+                            <span class="tab-icon">👤</span> Обліковий запис
+                        </button>
+                        <button class="settings-tab-btn" data-tab="privacy">
+                            <span class="tab-icon">🔒</span> Приватність
+                        </button>
+                        <button class="settings-tab-btn" data-tab="widgets">
+                            <span class="tab-icon">🧩</span> Віджети
+                        </button>
+                        <button class="settings-tab-btn" data-tab="appearance">
+                            <span class="tab-icon">🎨</span> Вигляд
+                        </button>
+                    </aside>
+
+
+                    <main class="modal-main">
+
+                        <div class="settings-tab-content active" id="tab-account">
+                            <h3 class="settings-group-title">Профіль</h3>
+                            <div class="settings-input-group">
+                                <label class="setting-field-label">Ім'я користувача</label>
+                                <input type="text" id="settings-username" class="modern-input"
+                                    placeholder="Вадим Волошин">
+                            </div>
+                            <div class="settings-input-group">
+                                <label class="setting-field-label">Електронна пошта</label>
+                                <input type="email" value="vadim@ksu.edu.ua" class="modern-input" disabled>
+                            </div>
+                            <div class="settings-input-group">
+                                <label class="setting-field-label">Місцезнаходження</label>
+                                <input type="text" id="settings-location" class="modern-input"
+                                    placeholder="м. Херсон, Україна">
+                            </div>
+                        </div>
+
+
+                        <div class="settings-tab-content" id="tab-privacy">
+                            <h3 class="settings-group-title">Конфіденційність</h3>
+                            <div class="setting-toggle-row">
+                                <div class="setting-info">
+                                    <span class="setting-label">Показувати інвентар</span>
+                                    <span class="setting-desc">Дозволити іншим бачити ваші предмети</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-toggle-row">
+                                <div class="setting-info">
+                                    <span class="setting-label">Відображати успішність</span>
+                                    <span class="setting-desc">Показувати оцінки іншим користувачам</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-grades" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-toggle-row">
+                                <div class="setting-info">
+                                    <span class="setting-label">Стрічка активності</span>
+                                    <span class="setting-desc">Публікувати ваші досягнення автоматично</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="toggle-activity" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <div class="settings-tab-content" id="tab-widgets">
+                            <h3 class="settings-group-title">Керування віджетами</h3>
+                            <p class="setting-desc" style="margin-bottom: 20px;">Оберіть віджети, які будуть
+                                відображатися на вашій сторінці.</p>
+
+                            <div class="widgets-slots-container">
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 1</span>
+                                    <select class="widget-slot-select" id="slot-1">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts" selected>Контакти</option>
+                                        <option value="ranking">Рейтинг</option>
+                                        <option value="tip">Порада дня</option>
+                                        <option value="activity">Активність</option>
+                                        <option value="calendar">Календар</option>
+                                        <option value="quests">Щоденні Квести</option>
+                                    </select>
+                                </div>
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 2</span>
+                                    <select class="widget-slot-select" id="slot-2">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts">Контакти</option>
+                                        <option value="ranking" selected>Рейтинг</option>
+                                        <option value="tip">Порада дня</option>
+                                        <option value="activity">Активність</option>
+                                        <option value="calendar">Календар</option>
+                                        <option value="quests">Щоденні Квести</option>
+                                    </select>
+                                </div>
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 3</span>
+                                    <select class="widget-slot-select" id="slot-3">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts">Контакти</option>
+                                        <option value="ranking">Рейтинг</option>
+                                        <option value="tip" selected>Порада дня</option>
+                                        <option value="activity">Активність</option>
+                                        <option value="calendar">Календар</option>
+                                        <option value="quests">Щоденні Квести</option>
+                                    </select>
+                                </div>
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 4</span>
+                                    <select class="widget-slot-select" id="slot-4">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts">Контакти</option>
+                                        <option value="ranking">Рейтинг</option>
+                                        <option value="tip">Порада дня</option>
+                                        <option value="activity" selected>Активність</option>
+                                        <option value="calendar">Календар</option>
+                                        <option value="quests">Щоденні Квести</option>
+                                    </select>
+                                </div>
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 5</span>
+                                    <select class="widget-slot-select" id="slot-5">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts">Контакти</option>
+                                        <option value="ranking">Рейтинг</option>
+                                        <option value="tip">Порада дня</option>
+                                        <option value="activity">Активність</option>
+                                        <option value="calendar" selected>Календар</option>
+                                        <option value="quests">Щоденні Квести</option>
+                                    </select>
+                                </div>
+                                <div class="widget-slot-row">
+                                    <span class="slot-label">Слот 6</span>
+                                    <select class="widget-slot-select" id="slot-6">
+                                        <option value="none">-- Пусто --</option>
+                                        <option value="contacts">Контакти</option>
+                                        <option value="ranking">Рейтинг</option>
+                                        <option value="tip">Порада дня</option>
+                                        <option value="activity">Активність</option>
+                                        <option value="calendar">Календар</option>
+                                        <option value="quests" selected>Щоденні Квести</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="settings-tab-content" id="tab-appearance">
+                            <h3 class="settings-group-title">Налаштування інтерфейсу</h3>
+                            <div class="setting-toggle-row">
+                                <div class="setting-info">
+                                    <span class="setting-label">Анімації</span>
+                                    <span class="setting-desc">Увімкнути плавні переходи та мікро-анімації</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked id="toggle-animations">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="settings-input-group">
+                                <label class="setting-field-label">Акцентний колір</label>
+                                <div class="color-picker-grid">
+                                    <div class="color-opt active" style="background: #3b82f6;" data-color="blue"></div>
+                                    <div class="color-opt" style="background: #8b5cf6;" data-color="purple"></div>
+                                    <div class="color-opt" style="background: #10b981;" data-color="emerald"></div>
+                                    <div class="color-opt" style="background: #f59e0b;" data-color="amber"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+                <div class="modal-footer">
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="marketplace.js"></script>
+    <script src="profile.js"></script>
+    <div style="text-align: center; padding: 20px; opacity: 0.5;">
+        <a href="profile.html">основний профіль</a>
+    </div>
+</body>
+
+</html>
