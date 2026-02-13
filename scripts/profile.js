@@ -571,7 +571,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const newComment = {
                 id: Date.now(),
                 author: localStorage.getItem('ksu_user_name') || 'Вадим Волошин',
-                avatar: '/img/profile_photo.jpg',
+                avatar: 'img/profile_photo.jpg',
                 text: text,
                 date: 'Щойно',
                 likes: 0
